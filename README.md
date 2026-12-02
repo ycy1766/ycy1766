@@ -1,15 +1,14 @@
-📫 Here's skill set:
-- Kubernetes
-- Ceph
-- Openstack  (Using Kolla, Openstack Helm)
-- SDN 
-- Elastic Stack
-- Prometheus/Mimir(Cortex/)Loki/Grafana
-- Go
-- GitLab,Jenkins/ArgoCD
+## Hi, I'm Chanyeol 👋
 
-[![Tech Blog Badge](http://img.shields.io/badge/-Tech%20blog-black?style=flat-square&logo=github&link=https://cyuu.tistory.com/)](https://cyuu.tistory.com/) 
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/chanyeol-yoon-5b4363b5//)](https://www.linkedin.com/in/chanyeol-yoon-5b4363b5/) 
+I'm a cloud platform engineer at kt cloud. I build and operate OpenStack on
+Kubernetes, with a focus on virtual networking. 
 
+### Tech stack
+- **Languages:** Mostly Python, with some C and Go
+- **Cloud & compute:** OpenStack, Kubernetes, KVM, OpenStack-Helm, Kolla
+- **Networking:** Neutron (ML2/OVN), Open vSwitch, Kube-OVN, Geneve
+- **Storage:** Ceph, Cinder (PowerFlex), Manila (NetApp ONTAP)
+- **Observability:** Prometheus, Grafana Mimir, Cortex, Loki, Grafana, Elastic Stack
+- **CI/CD & GitOps:** GitLab, Jenkins, Argo CD
 
-
+[Tech blog](https://cyuu.tistory.com/) · [LinkedIn](https://www.linkedin.com/in/chanyeol-yoon-5b4363b5/)
