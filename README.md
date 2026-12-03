@@ -6,7 +6,7 @@ Kubernetes, with a focus on virtual networking.
 ### Tech stack
 - **Languages:** Mostly Python, with some C and Go
 - **Cloud & compute:** OpenStack, Kubernetes, KVM, OpenStack-Helm, Kolla
-- **Networking:** Neutron (ML2/OVN), Open vSwitch, Kube-OVN, Geneve
+- **Networking:** OVN/OVS , EVPN , Geneve
 - **Storage:** Ceph, Cinder (PowerFlex), Manila (NetApp ONTAP)
 - **Observability:** Prometheus, Grafana Mimir, Cortex, Loki, Grafana, Elastic Stack
 - **CI/CD & GitOps:** GitLab, Jenkins, Argo CD
